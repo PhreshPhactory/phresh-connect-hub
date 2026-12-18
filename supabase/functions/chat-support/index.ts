@@ -6,7 +6,7 @@ import {
   rateLimitResponse,
   RELAXED_RATE_LIMIT,
 } from "../_shared/rate-limit.ts";
-import { sanitizeText } from "../_shared/validation.ts";
+import { sanitizeText, isAllowedOrigin } from "../_shared/validation.ts";
 
 // Chat-specific rate limit: 20 messages per minute
 const CHAT_RATE_LIMIT = {
@@ -19,6 +19,14 @@ serve(async (req) => {
 
   if (req.method === "OPTIONS") {
     return new Response(null, { headers: corsHeaders });
+  }
+
+  // Only the site's own pages may use the paid assistant
+  if (!isAllowedOrigin(req.headers.get("origin"))) {
+    return new Response(JSON.stringify({ error: "Forbidden" }), {
+      status: 403,
+      headers: { ...corsHeaders, "Content-Type": "application/json" },
+    });
   }
 
   // Rate limiting
@@ -129,6 +137,7 @@ When someone wants to learn more about services, direct them to the Services pag
           ...sanitizedMessages,
         ],
         stream: true,
+        max_tokens: 2000,
       }),
     });
 

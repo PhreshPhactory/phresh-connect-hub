@@ -87,3 +87,9 @@ export function safeOrigin(candidate: string | null | undefined): string {
   const c = (candidate || "").replace(/\/+$/, "");
   return ALLOWED_ORIGINS.includes(c) ? c : "https://phreshphactory.com";
 }
+
+/** True only when the request comes from one of the site's own pages. */
+export function isAllowedOrigin(candidate: string | null | undefined): boolean {
+  const c = (candidate || "").replace(/\/+$/, "");
+  return ALLOWED_ORIGINS.includes(c);
+}
