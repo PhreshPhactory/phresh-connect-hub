@@ -33,6 +33,7 @@ export type Database = {
           whatsapp: string | null
           youtube: string | null
         }
+        ComputedFields: never
         Insert: {
           country?: string | null
           created_at?: string
@@ -79,6 +80,7 @@ export type Database = {
           user_agent: string | null
           viewed_at: string
         }
+        ComputedFields: never
         Insert: {
           blog_post_id: string
           id?: string
@@ -123,6 +125,7 @@ export type Database = {
           video_url: string | null
           view_count: number
         }
+        ComputedFields: never
         Insert: {
           brand_name?: string | null
           category: string
@@ -177,6 +180,7 @@ export type Database = {
           notes: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           brand_email?: string | null
           brand_instagram?: string | null
@@ -215,6 +219,7 @@ export type Database = {
           updated_at: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_order?: number
@@ -246,6 +251,7 @@ export type Database = {
           subject: string
           template_id: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           notes?: string | null
@@ -284,6 +290,7 @@ export type Database = {
           products_description: string
           social_handle: string | null
         }
+        ComputedFields: never
         Insert: {
           affiliate_platform?: string | null
           biggest_challenge: string
@@ -325,6 +332,7 @@ export type Database = {
           referrer: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           clicked_at?: string
           id?: string
@@ -354,6 +362,7 @@ export type Database = {
           phone: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           affiliate_program?: string | null
           categories?: string[]
@@ -390,6 +399,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content?: string
           cover_image?: string | null
@@ -426,6 +436,7 @@ export type Database = {
           name: string | null
           source: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -463,6 +474,7 @@ export type Database = {
           twitter: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           categories?: string[] | null
           contact_notes?: string | null
@@ -523,6 +535,7 @@ export type Database = {
           total_amount: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           accommodations?: string | null
           business_city_state: string
@@ -566,6 +579,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -594,6 +608,7 @@ export type Database = {
           stripe_session_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           brand_email: string
           brand_name: string
