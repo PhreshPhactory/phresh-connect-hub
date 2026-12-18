@@ -177,9 +177,14 @@ const Footer = () => {
         <div className="container-custom py-6">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/50">
             <p>© {new Date().getFullYear()} Phresh Phactory, Inc. All rights reserved.</p>
-            <Link to="/privacy" className="hover:text-tertiary transition-colors duration-300">
-              Privacy Policy
-            </Link>
+            <div className="flex items-center gap-6">
+              <Link to="/terms" className="hover:text-tertiary transition-colors duration-300">
+                Terms & Conditions
+              </Link>
+              <Link to="/privacy" className="hover:text-tertiary transition-colors duration-300">
+                Privacy Policy
+              </Link>
+            </div>
           </div>
         </div>
       </div>
